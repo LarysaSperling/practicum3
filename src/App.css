@@ -1,0 +1,38 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.app.light {
+  background-color: #cfe8ef;
+  color: #0b1c55;
+
+  --line-color: #0b1c55;
+
+  --btn-bg: transparent;
+  --btn-color: #0b1c55;
+  --btn-border: #0b1c55;
+
+  --main-bg: #c8e2eb;
+}
+
+
+
+.app.dark {
+  background-color: #083743; 
+  color: #e6f6ff;
+
+  --line-color: #e6f6ff;
+
+ 
+  --btn-bg: #4b2cff;
+  --btn-color: #ffffff;
+  --btn-border: #ffffff;
+
+ 
+  --main-bg: #244f5a; 
+}
+
+

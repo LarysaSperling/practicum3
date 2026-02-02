@@ -1,0 +1,10 @@
+.header {
+  padding: 20px 30px;
+  border-bottom: 2px solid var(--line-color);
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}

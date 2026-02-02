@@ -1,0 +1,6 @@
+.footer {
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid var(--line-color);
+}
